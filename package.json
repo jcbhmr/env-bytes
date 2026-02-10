@@ -1,0 +1,63 @@
+{
+  "workspaces": [
+    "packages/[!@]*",
+    "packages/@*/*"
+  ],
+  "type": "module",
+  "name": "@jcbhmr/env-bytes",
+  "version": "1.0.0",
+  "description": "🔎 Environment variables exposed as Uint8Arrays",
+  "exports": {
+    "node-addons": "./index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jcbhmr/env-bytes.git"
+  },
+  "license": "MIT",
+  "files": [
+    "./index.d.ts",
+    "./index.js"
+  ],
+  "napi": {
+    "binaryName": "env-bytes",
+    "targets": [
+      "x86_64-pc-windows-msvc",
+      "x86_64-apple-darwin",
+      "x86_64-unknown-linux-gnu",
+      "x86_64-unknown-linux-musl",
+      "aarch64-unknown-linux-gnu",
+      "aarch64-apple-darwin",
+      "x86_64-unknown-freebsd",
+      "aarch64-unknown-linux-musl"
+    ]
+  },
+  "engines": {
+    "node": "^25 || ^24 || ^22 || ^20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^3.2.0",
+    "@types/bun": "^1.3.5",
+    "@types/deno": "^2.5.0",
+    "@types/node": "^25.0.6",
+    "bun": "^1.3.5",
+    "deno": "^2.6.4",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "detect-libc": "^2.1.2"
+  },
+  "optionalDependencies": {
+    "@jcbhmr/env-bytes-win32-x64": "1.0.0",
+    "@jcbhmr/env-bytes-darwin-x64": "1.0.0",
+    "@jcbhmr/env-bytes-linux-x64-gnu": "1.0.0",
+    "@jcbhmr/env-bytes-linux-x64-musl": "1.0.0",
+    "@jcbhmr/env-bytes-linux-arm64-gnu": "1.0.0",
+    "@jcbhmr/env-bytes-darwin-arm64": "1.0.0"
+  }
+}

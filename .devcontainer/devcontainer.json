@@ -1,0 +1,14 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/javascript-node",
+    "features": {
+        "ghcr.io/devcontainers/features/rust": {}
+    },
+    "updateContentCommand": "curl -fsSL https://bun.com/install | bash && curl -fsSL https://deno.land/install.sh | sh -s -- -y",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "rust-lang.rust-analyzer"
+            ]
+        }
+    }
+}
